@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "publish_mcp": {
+      "url": "https://grader.recmoment.net/publish/mcp"
+    }
+  }
+}

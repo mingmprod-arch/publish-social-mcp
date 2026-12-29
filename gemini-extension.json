@@ -1,0 +1,10 @@
+{
+  "name": "publish-social",
+  "version": "0.1.1",
+  "description": "Check the connected Facebook Page or Instagram account and preview posts before approved publishing.",
+  "mcpServers": {
+    "publish_mcp": {
+      "httpUrl": "https://grader.recmoment.net/publish/mcp"
+    }
+  }
+}

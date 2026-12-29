@@ -1,0 +1,11 @@
+{
+ "name":"publish-social",
+ "displayName":"Publish Social by Marketing Grader",
+ "version":"0.1.1",
+ "author":{"name":"Marketing Grader"},
+ "description":"Check a Facebook Page or Instagram account, preview a caption and publish only after explicit approval.",
+ "homepage":"https://grader.recmoment.net/publish/connect",
+ "repository":"https://github.com/mingmprod-arch/publish-social-mcp",
+ "keywords":["facebook","instagram","preview","publishing"],
+ "mcpServers":"./mcp.json"
+}
