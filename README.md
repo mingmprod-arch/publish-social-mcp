@@ -4,7 +4,7 @@
 
 Preview Facebook Page and Instagram posts with an AI assistant. Check the exact destination before approving a public post or choosing a time.
 
-[Try the local preview](#local-preview) · [Read-only Marketing Grader](https://github.com/mingmprod-arch/marketing-grader-mcp) · [Privacy](https://grader.recmoment.net/privacy) · [Terms](https://grader.recmoment.net/terms)
+[Open the interactive preview](https://mingmprod-arch.github.io/publish-social-mcp/site/) · [Read-only Marketing Grader](https://github.com/mingmprod-arch/marketing-grader-mcp) · [Privacy](https://grader.recmoment.net/privacy) · [Terms](https://grader.recmoment.net/terms)
 
 ## Local preview
 
