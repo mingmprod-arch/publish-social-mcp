@@ -1,0 +1,21 @@
+name: Publish MCP Registry entry
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'mingmprod-arch/publish-social-mcp'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate and submit public metadata
+        run: |
+          set -eu
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/server.json" -o server.json
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.53/mcp-publisher_linux_amd64.tar.gz -o bin.tar.gz
+          echo 'b9517fc6841361743e14153002a62c0ffc1ec69e51579427cfcd7715bfa7edfa  bin.tar.gz' | sha256sum -c -
+          tar xzf bin.tar.gz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
