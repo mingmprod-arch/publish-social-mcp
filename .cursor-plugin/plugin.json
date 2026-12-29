@@ -5,6 +5,7 @@
  "author":{"name":"Marketing Grader"},
  "description":"Check a Facebook Page or Instagram account, preview a caption and publish only after explicit approval.",
  "homepage":"https://grader.recmoment.net/publish/connect",
+ "logo":"./marketing-grader.svg",
  "repository":"https://github.com/mingmprod-arch/publish-social-mcp",
  "keywords":["facebook","instagram","preview","publishing"],
  "mcpServers":"./mcp.json"
