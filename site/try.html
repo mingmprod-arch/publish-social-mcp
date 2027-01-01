@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Facebook &amp; Instagram MCP preview playground | Publish Social</title>
+<meta name="description" content="Try a local caption preview for Facebook Pages and Instagram professional accounts. No account required. Copy a preview-only prompt for your AI assistant.">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/try.html">
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:auto;max-width:880px;background:#f6f7f9;color:#202328;padding:24px;font:16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}a,b{color:#a42531}h1{margin:28px 0 0;font-size:clamp(24px,5vw,36px)}main{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}section,details{min-width:0;background:white;border:1px solid #dee2e7;border-radius:18px;padding:20px}label,summary{display:block;font-weight:650}input,textarea,select,button{font:inherit;display:block;width:100%;padding:10px;border:1px solid #ccd0d6;border-radius:10px;background:white;color:inherit;margin:6px 0 14px}textarea{resize:vertical}button{background:#a42531;color:white;cursor:pointer;border:0}button:disabled{background:#59616c;cursor:default}output{display:block;white-space:pre-wrap}small{color:#515864}summary{cursor:pointer} @media(max-width:660px){main{grid-template-columns:1fr}body{padding:14px}}
+</style></head><body>
+<nav><a href="./">Marketing Grader · Publish Social</a><a href="install.html">連接助手 · Setup →</a></nav>
+<h1>試寫一篇帖文</h1>
+<b>本機試稿 · Local preview only</b><br>示範帳戶，毋須登入。呢頁唔會上傳內容、排程或者發帖。<br><small>No account required. Sample destinations only. No upload or delivery.</small>
+<main><section>
+<label for="channel">平台 · Platform</label><select id="channel"><option value="fb">Facebook Page</option><option value="ig">Instagram Professional</option></select>
+<label for="caption">文案 · Caption</label><textarea id="caption" rows="4" autocomplete="off">星期六開放日，歡迎嚟參觀！</textarea>
+<label for="image" hidden id="media">相片 · Public HTTPS JPEG URL<input id="image" type="url" autocomplete="off" placeholder="https://…"></label>
+<small>請用示範資料，勿貼私人連結。Use public sample data only.</small></section>
+<section><b id="name"></b><output id="text"></output><p role="status" id="notice"></p>
+<label for="prompt">只預覽指令 · Preview request</label><textarea id="prompt" rows="5" readonly></textarea>
+<button id="copy" disabled>複製指令 · Copy</button><small>複製後貼到助手先會分享內容。圖像網址只檢查格式，無下載或驗證檔案。The assistant requires a separate connection. This is a text mockup.</small></section></main>
+<details open><summary>正式使用前 · Before connecting</summary>
+<p>Facebook 專頁可以先試純文字。Instagram 專業帳戶需要公開 JPEG。先用 check_connection 核對品牌及帳戶。唔符合就停止，勿覆蓋其他授權。</p>
+<p>Check the destination with check_connection. If it differs, stop. Use preview_post for review. A preview does not save a draft or enforce team approval. OAuth grants public posting access. Only request publish_post after explicit approval of the exact content and destination.</p>
+<p>登入顯示 Invalid state？由原本助手重新開始一次，喺同一瀏覽器完成，唔好重用舊回調網址。If delivery is uncertain, check the platform before retrying.</p>
+<a href="facebook-instagram-guide.html">預覽案例 · Worked examples →</a></details>
+<script src="try.js"></script></body></html>

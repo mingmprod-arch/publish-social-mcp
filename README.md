@@ -38,6 +38,9 @@ For Cursor, merge the server entry from [mcp.json](mcp.json) into your MCP confi
 
 ## Preview first
 
+[Try a local preview without OAuth](https://mingmprod-arch.github.io/publish-social-mcp/site/try.html). Use sample text. The page never fetches the image. Copying the request does not send it to an assistant. A live preview is not a saved draft or a mandatory approval gate.
+
+
 > Run check_connection. Show the brand, platform and account. If the destination is correct, use preview_post for “Our open day is Saturday.” Stop after preview. Do not publish.
 
 Instagram requires a public HTTPS JPEG URL. A preview checks the request without posting or scheduling. It does not verify that the provider will accept a live post. Only request publish_post after explicitly approving the exact account, copy and image. Never blindly retry an uncertain result.
