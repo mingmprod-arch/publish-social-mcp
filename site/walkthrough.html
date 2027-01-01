@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html">
+<title>Preview a Facebook or Instagram post with Publish MCP | 互動示範</title>
+<meta name="description" content="Try a Facebook Page or Instagram professional account preview locally. Check the destination, revise a draft and simulate approval. No login, real account or publishing.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#21242a;font:16px/1.55 system-ui,-apple-system,sans-serif;--red:#a42531}header{background:white;border-bottom:1px solid #e0e4e8}header div,main,footer{width:min(94%,900px);margin:auto}header div,footer,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;padding:14px 0}header a{font-weight:700;text-decoration:none;color:inherit}a{color:var(--red);text-underline-offset:4px}header b{color:white;background:var(--red);border-radius:7px;padding:4px 9px;margin-right:8px}h1{font-size:clamp(23px,4vw,32px);margin:24px 0 6px}h2{font-size:19px;margin:0 0 12px}p{margin:0 0 16px;color:#505661}article,section{background:white;padding:clamp(14px,3vw,26px);border:1px solid #e0e4e8;border-radius:14px;min-width:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}button,textarea,select{font:inherit;background:white;border:1px solid #ccd1d8;border-radius:9px;color:inherit;padding:9px 12px;min-height:45px}button,select{cursor:pointer}textarea,select{width:100%;margin:5px 0 12px}textarea{resize:vertical}button.primary{background:var(--red);color:white;border-color:var(--red);flex:1}button:disabled{background:#e6e8ed;color:#545a66;border-color:transparent;cursor:default}small{color:#535965}#status{color:var(--red);font-weight:650;background:#fcf0f0;border-radius:8px;padding:10px 12px;margin:14px 0}svg{width:100%;display:block;border-radius:9px;margin:14px 0}#copy{white-space:pre-wrap;overflow-wrap:anywhere;color:#202328;margin:12px 0}code{font-size:14px;color:#555}footer a{padding:10px 0}summary{cursor:pointer;padding:14px 0}label{font-weight:600}:focus-visible{outline:3px solid #155c9a;outline-offset:2px}@media(max-width:680px){.grid{grid-template-columns:1fr;gap:12px}main,header div,footer{width:92%}header a{font-size:14px}.actions{padding:4px 0}textarea{margin-bottom:2px}}
+</style>
+</head>
+<body>
+<header><div><a href="index.html"><b>M</b>Marketing Grader</a><button id="locale">English</button></div></header>
+<main>
+<h1 data-en="Review a post before it goes live">發帖之前，試一次核稿</h1>
+<p data-en="Local simulation only. No sign-in, upload, scheduling or publishing.">本機模擬，唔使登入。唔會上傳、排期或發帖。</p>
+<div class="grid">
+<section>
+<h2 data-en="1 · Check the destination">1 · 核對發帖帳戶</h2>
+<label for="platform" data-en="Sample account">示範帳戶</label>
+<select id="platform"><option value="fb">Facebook Page · Sample Studio</option><option value="ig">Instagram Pro · @sample_studio</option></select>
+<h2 data-en="2 · Edit your sample caption">2 · 試改文案</h2>
+<label for="caption" data-en="Caption">帖文內容</label>
+<textarea id="caption" rows="3" autocomplete="off" spellcheck="false">今個星期六，嚟工作室試下親手印一張明信片。</textarea>
+<div class="actions"><button id="preview" class="primary" data-en="Preview draft">預覽草稿</button><button id="reset" data-en="Reset">重新試</button></div>
+<small data-en="Use sample text. Editing the caption or changing accounts clears your review.">只輸入示範文字。改文案或轉帳戶後，要重新核對。</small>
+</section>
+<article>
+<h2 data-en="3 · Review the exact draft">3 · 核對呢一版</h2>
+<strong id="target"></strong>
+<svg role="img" aria-label="Sample Studio · postcard" viewBox="0 0 420 196" xmlns="http://www.w3.org/2000/svg">
+<rect width="420" height="196" fill="#eee5d6"/><g transform="rotate(-9 205 93)">
+<rect x="94" y="24" width="243" height="156" fill="#cdbca3"/><rect x="89" y="18" width="243" height="156" fill="#fffaf2"/>
+<circle cx="244" cy="80" r="37" fill="#c14533"/><path d="M106 128L166 61Q190 34 217 81L250 128Z" fill="#1c574e"/><path d="M196 128Q255 42 315 128Z" fill="#d9a85d"/>
+<text x="106" y="154" font-size="13" letter-spacing="3" font-family="serif" fill="#1c574e">SAMPLE STUDIO</text>
+</g></svg>
+<p id="copy"></p>
+<small id="media"></small>
+<div role="status" id="status"></div>
+<div class="actions"><button class="primary" id="approve" disabled data-en="Simulate approval">模擬確認</button><button id="revise" disabled data-en="Revise">退回修改</button></div>
+</article>
+</div>
+<details><summary data-en="How would I ask my AI assistant?">真正接駁後，點樣同 AI 講？</summary>
+<p data-en="Run check_connection. Stop if the brand or account is unclear. Show the exact caption and media URL with preview_post only. Do not publish or schedule.">用 check_connection 核對品牌同帳戶，唔清楚就停。只用 preview_post 顯示原文同圖片網址，唔好發帖或排期。</p>
+<p data-en="The buttons above simulate a review locally. They never grant permission to a real assistant. Instagram needs a public HTTPS JPEG for an actual image preview.">上面嘅按鈕只供演練，唔會授權真正嘅助手。實際預覽 Instagram 單圖需要公開 HTTPS JPEG 網址。</p></details>
+<noscript>請開啟 JavaScript 試用互動示範。 Enable JavaScript for the interactive demo.</noscript>
+</main>
+<footer><a href="try.html" data-en="Check my draft">檢查自己嘅草稿</a><a href="review.html" data-en="Print a review sheet">列印核稿單</a><a href="install.html" data-en="Connect an AI assistant →">AI 接駁指引 →</a></footer>
+<script src="walkthrough.js"></script>
+</body></html>
