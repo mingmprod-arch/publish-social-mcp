@@ -4,6 +4,15 @@ Connect one Facebook Page or Instagram professional account to an AI assistant. 
 
 [Manage connections](https://grader.recmoment.net/publish/connect) · [Interactive demo](https://mingmprod-arch.github.io/publish-social-mcp/site/) · [Privacy](https://grader.recmoment.net/privacy) · [Terms](https://grader.recmoment.net/terms)
 
+## Which MCP server should I use?
+
+| Task | Server |
+| --- | --- |
+| Check a Facebook Page or professional Instagram destination, preview a caption or publish after approval | [Publish Social](#connect) via `/publish/mcp` |
+| Check the content calendar or review saved results without publishing access | [Marketing Grader](https://github.com/mingmprod-arch/marketing-grader-mcp) via `/mcp` |
+
+The interactive demo uses sample data. For a real preview, connect below. The publisher requires posting permission even if you only ask for a preview. A preview does not schedule a post.
+
 ## Connect
 
 Use the Streamable HTTP endpoint `https://grader.recmoment.net/publish/mcp` with OAuth. An eligible Marketing Grader account and a connected social account are required. The consent screen grants public posting access for 90 days. Keep your credentials private. Do not replace an existing authorization for another client.
