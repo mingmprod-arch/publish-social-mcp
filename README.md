@@ -4,6 +4,8 @@ Connect one Facebook Page or Instagram professional account to an AI assistant. 
 
 [Manage connections](https://grader.recmoment.net/publish/connect) · [Interactive demo](https://mingmprod-arch.github.io/publish-social-mcp/site/) · [Privacy](https://grader.recmoment.net/privacy) · [Terms](https://grader.recmoment.net/terms)
 
+[Install in your assistant](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html) · [Facebook and Instagram examples](https://mingmprod-arch.github.io/publish-social-mcp/site/facebook-instagram-guide.html) · [Sitemap](https://mingmprod-arch.github.io/publish-social-mcp/sitemap.xml)
+
 ## Which MCP server should I use?
 
 | Task | Server |

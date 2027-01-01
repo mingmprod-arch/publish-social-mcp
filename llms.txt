@@ -1,0 +1,12 @@
+# Publish Social by Marketing Grader
+
+> OAuth MCP server for a Facebook Page or an Instagram professional account. The public demo uses simulated data.
+
+## Documentation
+- [Setup for five clients](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html)
+- [Facebook and Instagram preview guide](https://mingmprod-arch.github.io/publish-social-mcp/site/facebook-instagram-guide.html)
+- [Server manifest](https://mingmprod-arch.github.io/publish-social-mcp/server.json)
+- [Source and limitations](https://github.com/mingmprod-arch/publish-social-mcp)
+
+## Access
+Streamable HTTP endpoint https://grader.recmoment.net/publish/mcp requires social:publish approval. check_connection identifies the destination. preview_post does not publish or schedule. publish_post can publish publicly. A preview does not establish delivery. Read-only calendar access uses a different endpoint.

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用 AI 預覽 Facebook 同 Instagram 帖文 | Publish Social MCP guide</title>
+<meta name="description" content="用 Publish Social by Marketing Grader 接駁 Facebook 專頁或 Instagram 專業帳戶，核對目的地，安全預覽。Connect via OAuth and preview a post before approving publication.">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/facebook-instagram-guide.html">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202328;background:#fafafb;font:1rem/1.65 system-ui,-apple-system,"PingFang TC",sans-serif;overflow-wrap:anywhere}
+a{color:#942030;text-underline-offset:4px}a:focus-visible{outline:3px solid #146593;outline-offset:4px}
+header{background:white;border-bottom:1px solid #e3e6eb}nav,main{max-width:920px;margin:auto;padding:0 5%}nav,footer,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px}nav{min-height:68px;padding-block:10px}nav a,footer a,.actions a{padding:10px 0}
+.brand{margin-right:auto;font-weight:750;color:#202328;text-decoration:none}.brand b{background:#a42531;color:white;border-radius:7px;padding:4px 9px;margin-right:8px}
+h1,h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.25;margin:.25em 0 .6em;letter-spacing:-.02em}h3{font-size:1.15rem;margin:.4em 0}p{margin:.5em 0 1em}
+section{padding:38px 0;border-bottom:1px solid #ddd}small{color:#942030;letter-spacing:.07em;font-weight:700}ol{padding-left:1.5em}li{padding:.35em 0 .35em .25em}li::marker{color:#a42531;font-weight:bold}
+code{font-size:.95em}article{background:white;border:1px solid #dedee4;padding:18px;border-radius:16px;margin:14px 0}blockquote{margin:0;padding-left:14px;border-left:3px solid #a42531}article p:last-child{margin-bottom:0}
+.actions a:first-child{background:#a42531;color:white;text-decoration:none;padding:11px 16px;border-radius:8px;font-weight:650}footer{padding:18px 0 32px}
+</style>
+</head>
+<body>
+<header><nav><a class="brand" href="index.html"><b>M</b>Marketing Grader</a><a href="#hk">繁中</a><a href="#en" lang="en">English</a></nav></header>
+<main>
+<section id="hk">
+<small>Publish Social MCP</small>
+<h1>用 AI 預覽 Facebook 同 Instagram 帖文</h1>
+<p>管理幾個品牌，最怕出錯專頁。先叫助手顯示連接咗邊個帳戶，再預覽文案同圖片。</p>
+<div class="actions"><a href="index.html#preview">用示範資料試一次</a><a href="https://github.com/mingmprod-arch/publish-social-mcp#connect">安裝指引</a></div>
+<h3>用自己帳戶預覽</h3>
+<ol>
+<li>用符合資格嘅 Marketing Grader 帳戶<a href="https://grader.recmoment.net/publish/connect">核對社交帳戶</a>。揀一個 Facebook 專頁或 Instagram 專業帳戶。</li>
+<li>喺支援 OAuth 嘅助手加入 Streamable HTTP 網址 <code>https://grader.recmoment.net/publish/mcp</code>。即使只做預覽，授權亦會賦予助手 90 日公開發帖權限。保留其他助手嘅授權，唔好分享密鑰。</li>
+<li>用以下例子，先換成自己嘅專頁名。只想查日曆就用<a href="https://github.com/mingmprod-arch/marketing-grader-mcp">唯讀 MCP</a>。</li>
+</ol>
+<article>
+<small>虛構例子 · Facebook</small>
+<h3>兩間分店，淨係旺角店有活動</h3>
+<blockquote>用 check_connection 列出品牌、平台同帳戶。只限 Facebook 專頁「紙室旺角店」。如果完全吻合，用 preview_post 預覽「星期六開放日，歡迎來試紙！」。其他情況即停。唔好發佈或排期。</blockquote>
+<p>如果見到「紙室中環店」，停低重新核對。即使旺角店預覽通過，亦未代表 Facebook 已經接受帖文。</p>
+</article>
+<article><small>Instagram · 相片帖文</small><h3>張相點交畀助手？</h3><p>提供可公開讀取嘅 HTTPS JPEG 網址，指定 Instagram 專業帳戶同文案。私人相簿連結唔適用。叫助手核對目的地後只做預覽。</p></article>
+<p>預覽唔會發佈或排期。發佈前要逐項確認帳戶、文案同圖片。結果不明時先查原平台，避免重複發帖。</p>
+</section>
+<section id="en" lang="en">
+<small>Publish Social MCP</small>
+<h2>How to preview a Facebook Page or Instagram post with AI</h2>
+<p>Check the destination before handing your assistant a caption. The demo uses sample data and requires no posting permission.</p>
+<div class="actions"><a href="index.html#preview">Try the demo</a><a href="https://github.com/mingmprod-arch/publish-social-mcp#connect">Client setup</a></div>
+<h3>Preview with your own account</h3>
+<ol>
+<li>Use an eligible Marketing Grader account to <a href="https://grader.recmoment.net/publish/connect">select a connected Facebook Page or professional Instagram account</a>.</li>
+<li>Add <code>https://grader.recmoment.net/publish/mcp</code> to a compatible Streamable HTTP client with OAuth. Consent grants public posting access for 90 days, even for a preview. Keep credentials private and preserve existing grants. For calendar checks, choose the <a href="https://github.com/mingmprod-arch/marketing-grader-mcp">read-only MCP server</a>.</li>
+<li>Replace the fictional Page name below with your exact destination.</li>
+</ol>
+<article><small>Facebook example</small><h3>Only one branch has an open day</h3>
+<blockquote>Run check_connection. Show the brand, platform and account. Only if the Facebook Page exactly matches “Paper Studio Mong Kok”, use preview_post for “Join us for our open day this Saturday!” Otherwise stop. Do not publish or schedule.</blockquote>
+<p>If the assistant shows the Central branch, stop and check the connection. A successful preview cannot guarantee Facebook will accept a live post.</p></article>
+<article><small>Instagram example</small><h3>What image should I provide?</h3><p>Supply a publicly accessible HTTPS JPEG URL, the exact professional account and your caption. A private album link will not work. Ask the assistant to check the destination and stop after preview.</p></article>
+<p>A preview neither publishes nor schedules. Approve the exact account, caption and media before requesting publication. If the outcome is uncertain, check the platform before retrying.</p>
+</section>
+<footer><a href="https://grader.recmoment.net/privacy">私隱政策 · Privacy</a><a href="https://grader.recmoment.net/terms">服務條款 · Terms</a></footer>
+<section><h2>Facebook · Codex 預覽驗收</h2><p>之前用獨立測試專頁完成 Codex OAuth，核對帳戶同預覽共五次，五次均回報 <code>published=false</code>。只驗證到預覽，未測試公開發佈或 Instagram 送達。</p><p lang="en">Our Codex test with a dedicated Facebook Page returned published=false on all five connection checks and previews combined. This covers neither live delivery nor Instagram.</p><a href="install.html">安裝指引 · Setup →</a></section></main>
+</body>
+</html>

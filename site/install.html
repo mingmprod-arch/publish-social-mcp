@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-HK"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/install.html">
+<title>Facebook &amp; Instagram MCP setup · Publish Social</title>
+<meta name="description" content="Connect Publish Social to Cursor, GitHub Copilot in VS Code, ChatGPT, Codex or Gemini CLI. Preview before posting.">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:820px;padding:20px;background:#f6f7f9;color:#202328;font:16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}section{background:white;border:1px solid #dbe0e6;border-radius:16px;padding:20px;margin:16px 0}a{color:#95202c}a.btn{display:inline-block;padding:11px 16px;background:#a42531;color:white;text-decoration:none;border-radius:10px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7f9;padding:12px;border-radius:8px}summary{cursor:pointer;padding:12px 0}h2{margin:0 0 12px;font-size:20px}h1{line-height:1.2}small{display:block;margin-top:12px}
+</style>
+<main><a href="index.html">← Marketing Grader · Publish Social</a>
+<h1>連接 AI 助手</h1>
+<p>揀一個助手。先<a href="https://grader.recmoment.net/publish/connect">核對社交帳戶</a>，已有連接就保留。安裝連結只開啟設定，OAuth 授權會容許公開發帖，有效期 90 日。唔好分享密鑰。</p>
+<p lang="en">Choose one client. Keep existing connections. Install links open setup. OAuth grants public posting access for 90 days, even for previews. Client and workspace restrictions apply.</p>
+<section id="cursor"><h2>Cursor</h2><a class="btn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=publish_mcp&amp;config=eyJ1cmwiOiJodHRwczovL2dyYWRlci5yZWNtb21lbnQubmV0L3B1Ymxpc2gvbWNwIn0%3D">用 Cursor 開啟 · Open Cursor</a>
+<details><summary>手動合併 · Merge into .cursor/mcp.json</summary><pre>{
+  "mcpServers": {
+    "publish_mcp": {
+      "url": "https://grader.recmoment.net/publish/mcp"
+    }
+  }
+}</pre></details><a href="https://cursor.com/docs/context/mcp/install-links">Cursor Docs</a></section>
+<section id="copilot"><h2>GitHub Copilot · VS Code</h2><a class="btn" href="vscode:mcp/install?%7B%22name%22%3A%22publish_mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgrader.recmoment.net%2Fpublish%2Fmcp%22%7D">用 VS Code 開啟 · Open VS Code</a>
+<details><summary>手動合併 · Merge into .vscode/mcp.json</summary><pre>{
+  "servers": {
+    "publish_mcp": {
+      "type": "http",
+      "url": "https://grader.recmoment.net/publish/mcp"
+    }
+  }
+}</pre></details><a href="https://code.visualstudio.com/api/extension-guides/ai/mcp">VS Code Docs</a></section>
+<section id="chatgpt"><h2>ChatGPT</h2>如工作區支援，按 <a href="https://developers.openai.com/plugins/deploy/connect-chatgpt">官方指引</a>加入自訂伺服器。<p>ChatGPT Plugins → + → Add custom MCP server → Publish Social · Facebook and Instagram preview and publishing → OAuth</p><pre>https://grader.recmoment.net/publish/mcp</pre></section>
+<section id="codex"><h2>Codex CLI</h2><a href="https://developers.openai.com/codex/mcp/">Terminal · 只喺未添加時執行 add</a>
+<pre>codex mcp list
+codex mcp add publish_mcp --url https://grader.recmoment.net/publish/mcp</pre>未登入先執行 · If signed out<pre>codex mcp login publish_mcp</pre></section>
+<section id="gemini"><h2>Gemini CLI</h2><a href="https://geminicli.com/docs/extensions/">Terminal · 安裝擴充套件</a>
+<pre>gemini extensions install https://github.com/mingmprod-arch/publish-social-mcp</pre></section>
+<section><h2>只預覽 · Preview only</h2>先試 Facebook 專頁。請逐次核對目的地，拒絕任何發佈要求。
+<pre>Run check_connection. Show the Facebook Page and brand. Stop for my confirmation. After I confirm the destination, use preview_post for “Open day this Saturday”. Never publish or schedule.</pre>
+<small>已測 Codex OAuth 及 Facebook 預覽。其他助手授權及真實發帖未驗證。Only Codex OAuth and Facebook preview tested. No marketplace approval implied.</small></section></main></html>
