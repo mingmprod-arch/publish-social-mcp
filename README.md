@@ -19,6 +19,18 @@ Use a Facebook Page or Instagram professional account (public HTTPS JPEG require
 
 The interactive demo uses sample data. For a real preview, connect below. The publisher requires posting permission even if you only ask for a preview. A preview does not schedule a post.
 
+## Verify before connecting
+
+[Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mingmprod-arch%2Fpublish-social/versions/latest) · [Public OAuth metadata](https://grader.recmoment.net/.well-known/oauth-authorization-server/publish/oauth) · [Check source](tests/public-discovery.mjs)
+
+From a checkout with Node.js 20 or newer, run `node tests/public-discovery.mjs`. It sends three anonymous GET requests. A 401 with the expected Bearer challenge is correct for an unconnected client. The other two requests verify that the published resource, issuer, scope and endpoints match. This cannot verify an authenticated session, Glama health or delivery.
+
+| Goal | First step | Stop condition |
+| --- | --- | --- |
+| Check a Page before handing over copy | Ask for `check_connection` | Stop if the brand, platform or account differs |
+| Review Instagram copy with a colleague | Use the printable review sheet with a public JPEG URL | Stop if the image or caption changes |
+| Require mandatory sign-off on every post | Use an independently enforced approval workflow | The public demo and client instructions alone cannot guarantee sign-off |
+
 ## Connect
 
 Use the Streamable HTTP endpoint `https://grader.recmoment.net/publish/mcp` with OAuth. An eligible Marketing Grader account and a connected social account are required. The consent screen grants public posting access for 90 days. Keep your credentials private. Do not replace an existing authorization for another client.

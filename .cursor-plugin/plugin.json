@@ -1,9 +1,9 @@
 {
  "name":"publish-social",
  "displayName":"Publish Social by Marketing Grader",
- "version":"0.1.1",
+ "version":"0.1.2",
  "author":{"name":"Marketing Grader"},
- "description":"Check a Facebook Page or Instagram account, preview a caption and publish only after explicit approval.",
+ "description":"Preview and publish posts to a Facebook Page or Instagram professional account via OAuth.",
  "homepage":"https://grader.recmoment.net/publish/connect",
  "logo":"./marketing-grader.svg",
  "repository":"https://github.com/mingmprod-arch/publish-social-mcp",

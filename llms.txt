@@ -2,6 +2,10 @@
 
 > OAuth MCP server for a Facebook Page or an Instagram professional account. The public demo uses simulated data.
 
+## Verification
+- [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mingmprod-arch%2Fpublish-social/versions/latest)
+- [Reproducible anonymous discovery check](https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs) — checks the OAuth challenge and metadata only. No account, login or post.
+
 ## Documentation
 - [No-login interactive walkthrough](https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html) — simulated account check, preview, revision and review. Never publishes.
 - [Facebook and Instagram printable draft review](https://mingmprod-arch.github.io/publish-social-mcp/site/review.html) — local checklist only, no server-side team approval.
