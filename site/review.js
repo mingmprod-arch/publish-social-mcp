@@ -6,15 +6,7 @@ function reviewDraft(reset) {
   const account = el('account').value.trim();
   const caption = el('caption').value;
   const image = el('media').value.trim();
-  let issue = '';
-  if (!account || !caption.trim()) issue = '請填帳戶同文案';
-  else if (!image && platform.startsWith('Instagram')) issue = 'IG 需要圖片網址';
-  else if (image) {
-    try {
-      const url = new URL(image);
-      if (url.protocol !== 'https:' || url.username || url.password) throw Error();
-    } catch { issue = '請用有效、無登入資料嘅 HTTPS 網址'; }
-  }
+  const issue = !account ? '請填品牌及帳戶' : draftIssue(platform.startsWith('Instagram'), caption, image);
   const ready = !issue && el('who').checked && el('what').checked;
   el('status').textContent = issue || (ready ? '已核對 · 只供預覽' : '待核對');
   el('next').disabled = !ready;
