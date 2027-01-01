@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-HK"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Facebook &amp; Instagram draft review | Publish Social MCP 核稿單</title>
+<meta name="description" content="Review the destination, caption and image URL before an MCP preview. Print a review sheet without connecting a social account.">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px;color:#202532;background:#f6f7f9;font:16px/1.6 system-ui;max-width:760px}a,strong{color:#a01e31}section{background:white;border:1px solid #dadfe5;border-radius:18px;padding:clamp(14px,4vw,28px);margin:18px 0}label{display:block;margin:12px 0}input:not([type=checkbox]),select,textarea,button{display:block;width:100%;border:1px solid #bcc3cb;border-radius:9px;padding:11px;font:inherit;background:white;color:inherit}button{background:#a01e31;color:white;cursor:pointer;margin-top:12px}button:disabled{background:#646974;cursor:default}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}h1{margin-bottom:0}small{color:#555d69}@media print{nav,section,button,small{display:none}}
+</style>
+<nav><a href="index.html">Publish Social</a>　<a href="install.html">接駁 AI</a>　<a href="try.html">試稿</a></nav>
+<h1>發帖前核稿單</h1>
+<strong>本機處理 · 不會發帖</strong>
+<p>填好後列印或另存 PDF 交畀同事。改稿後要重新核對。呢張單唔會授權發帖，亦唔會限制其他工具發帖。</p>
+<section id="draft">
+<label>平台<select id="platform"><option>Facebook Page</option><option>Instagram Professional</option></select></label>
+<label>品牌及指定帳戶<input id="account" placeholder="例：花房 · @example" maxlength="150"></label>
+<label>文案<textarea id="caption" rows="4" placeholder="輸入待核對嘅原文"></textarea></label>
+<label>圖片網址（IG 必填）<input id="media" type="url" placeholder="https://…"></label>
+<small>IG 需要公開 HTTPS JPEG。請自行核對圖片內容，呢度只檢查網址格式，唔會載入圖片。勿填私人連結或密鑰。</small>
+</section>
+<section>
+<label><input type="checkbox" id="who"> 品牌、平台同帳戶正確</label>
+<label><input type="checkbox" id="what"> 已核對文案、圖片及使用權</label>
+</section>
+<strong role="status" id="status"></strong>
+<pre id="sheet"></pre>
+<button id="print">列印核稿單 / PDF</button>
+<button id="next" disabled>顯示只限預覽嘅 AI 指令</button>
+<pre id="prompt"></pre>
+<small lang="en">Local review only. No upload, account verification or enforced approval. Check the actual media again before publishing.</small>
+<script src="review.js"></script></html>

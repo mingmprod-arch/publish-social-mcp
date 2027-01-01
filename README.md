@@ -2,6 +2,10 @@
 
 Connect one Facebook Page or Instagram professional account to an AI assistant. Review the destination and caption before you approve a public post.
 
+[Review a draft with a colleague](https://mingmprod-arch.github.io/publish-social-mcp/site/review.html) · [Connect an AI client](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html)
+
+Use a Facebook Page or Instagram professional account (public HTTPS JPEG required for Instagram). The printable review sheet works without OAuth. It cannot enforce team approval. For a connected preview, ask “Check my account with check_connection, show preview_post only and stop.” OAuth can grant publishing access.
+
 [Manage connections](https://grader.recmoment.net/publish/connect) · [Interactive demo](https://mingmprod-arch.github.io/publish-social-mcp/site/) · [Privacy](https://grader.recmoment.net/privacy) · [Terms](https://grader.recmoment.net/terms)
 
 [Install in your assistant](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html) · [Facebook and Instagram examples](https://mingmprod-arch.github.io/publish-social-mcp/site/facebook-instagram-guide.html) · [Sitemap](https://mingmprod-arch.github.io/publish-social-mcp/sitemap.xml)
