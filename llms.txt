@@ -14,6 +14,8 @@
 - [Publishing workflow comparison](https://mingmprod-arch.github.io/publish-social-mcp/site/en/choose.html)
 
 ## Documentation
+- [Local Facebook and Instagram side-by-side photo demo](https://mingmprod-arch.github.io/publish-social-mcp/site/en/compare-drafts.html)
+
 - [Agent reference](https://mingmprod-arch.github.io/publish-social-mcp/site/en/agents.md)
 - [English guide](https://mingmprod-arch.github.io/publish-social-mcp/site/en/)
 - [Connection checks](https://mingmprod-arch.github.io/publish-social-mcp/site/en/status.html)

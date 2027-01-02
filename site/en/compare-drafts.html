@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Preview Facebook and Instagram side by side | Publish Social MCP</title>
+<meta name="description" content="Check a Facebook Page and Instagram caption with your own photo before publishing. No login or upload. Changes reset the review.">
+<link rel="stylesheet" href="style.css"><style>
+input,textarea,button{font:inherit;max-width:100%;padding:10px;border:1px solid #aaa;border-radius:8px;background:white}label{display:block;font-weight:650}input,textarea{width:100%;margin:5px 0 14px}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}article{min-width:0}article p{white-space:pre-wrap;overflow-wrap:anywhere}img{width:100%;display:block;margin:14px 0}img[hidden]{display:none}strong{display:block;overflow-wrap:anywhere}output{display:block;margin:18px 0;color:#842135}h1{font-size:clamp(34px,5vw,54px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style></head><body><header><a href="./">Marketing Grader · Publish Social</a><a href="../install.html">MCP setup</a></header>
+<main><h1>One photo, two feeds</h1><p lang="zh-HK">同一張相，先睇 Facebook 同 IG 排版。相片留喺裝置，唔會出帖。</p>
+<p>Local layout simulation only. No account connection, upload or publishing. The real feed may crop or wrap differently.</p>
+<section class="card"><div class="grid"><label>Facebook Page<input id="fb" maxlength="90" value="Weekend Studio"></label><label>Instagram<input id="ig" maxlength="90" value="@weekend.studio"></label></div>
+<label>Caption · 文案<textarea id="copy" rows="3" maxlength="10000">週六見！See you at the weekend market.</textarea></label>
+<label>Choose a photo · 揀相<input id="photo" type="file" accept="image/jpeg,image/png,image/webp"></label><small>JPEG, PNG or WebP up to 10 MB for this demo. Live publishing has separate media requirements.</small></section>
+<h2>Preview · 預覽</h2><div class="grid"><article><h3>Facebook Page</h3><strong id="page"></strong><p id="before"></p><img hidden id="first" alt="Facebook draft"><small id="fc"></small></article>
+<article><h3>Instagram</h3><strong id="handle"></strong><img hidden id="second" alt="Instagram draft"><p id="after"></p><small id="ic"></small></article></div>
+<output aria-live="polite" id="status">Choose a photo to review both drafts.</output>
+<div class="row"><button disabled class="button" id="review">Mark reviewed · 確認預覽</button><button id="clear">Clear · 清除</button></div>
+<p>This check stays on this page. It grants no publishing permission. Editing either destination, text or photo resets the check.</p>
+<h2>Try in your AI assistant</h2><blockquote>Check the connected account first. Show me the exact caption and destination for review. Stop before publishing or scheduling.</blockquote>
+<p><a href="choose.html">Compare publishing workflows</a> · <a href="preflight.html">Check URL requirements</a></p></main><script src="compare-drafts.js"></script></body></html>
