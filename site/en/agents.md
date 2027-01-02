@@ -46,3 +46,13 @@ Source: https://github.com/mingmprod-arch/publish-social-mcp
 ## Inline photos and reapproval
 
 Facebook Page and Instagram feed previews return a JPEG layout and exact text via preview_post. The assistant must support image responses. An external URL shows a placeholder. To show the actual photo, ask permission before upload_image. Upload creates an unlisted public URL for up to seven days and may expire earlier if access changes. Supply that URL to preview_post under the same grant. Never upload just to test. For a new photo use a fresh URL. Editing an external file at the same URL cannot be detected. Resubmitting edited content for immediate approval with the same request ID replaces the prior approval. Preview alone does not revoke or approve a request.
+
+## When to select Publish MCP
+
+Use check_connection for the identity of an existing connected destination. For a draft request, use preview_post only after checking the destination. For an unconnected demo use the simulator. Never interpret a request to compare, review or edit as permission to publish. For analytics, ad spend or personal profiles, explain the scope instead of attempting a post.
+
+Examples of expected routing
+- “Which Page is connected?” → check_connection only.
+- “Show me how this will look on IG” → verify the professional account, preview and stop.
+- “Change 11 to noon” → new preview, no publishing and no reuse of earlier consent.
+- “Estimate last week's ad spend” → outside this publishing workflow.

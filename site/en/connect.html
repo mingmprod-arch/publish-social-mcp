@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Connect Publish MCP to your AI assistant | Local setup helper</title>
+<meta name="description" content="Copy a Facebook Page and Instagram MCP connection setting for ChatGPT, Codex, Gemini CLI, Cursor or GitHub Copilot in VS Code. No credentials required to copy.">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/en/connect.html">
+<link rel="stylesheet" href="style.css">
+<style>summary{cursor:pointer;font-size:1.12rem;font-weight:700;padding:13px 0}details{border-top:1px solid #ddd9d3}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f3ef;padding:1em;border-radius:10px;font-size:.91rem}button{border:0;cursor:pointer;font:inherit}button:focus-visible,summary:focus-visible{outline:3px solid #166581;outline-offset:4px}details[open]{padding-bottom:16px}details[open] summary{color:#a32236}details p{margin-top:0}article{margin-bottom:1rem}details:target{outline:2px solid #a32236;outline-offset:4px}</style></head>
+<body><header><a href="../../">Marketing Grader · Publish MCP</a><a href="compare-drafts.html">Try a demo · 免登入試用</a></header>
+<main><div class="title"><span class="kicker">Local setup helper · 免費複製設定</span>
+<h1>Which assistant do you use?</h1>
+<p>Choose a client to copy its public connection settings. Nothing is installed, authorized or posted here. Never overwrite existing connections.</p>
+<p lang="zh-HK">揀助手，複製設定。保留原有帳戶同設定。正式授權會開放發帖權限，只想試用可以先睇示範。</p></div>
+<article><h2>1 · Copy one setting</h2>
+<noscript>Select and copy the text manually.</noscript>
+<details><summary>ChatGPT</summary><p>If your plan and workspace allow custom apps, paste this URL into the MCP connection field.</p><pre><code>https://grader.recmoment.net/publish/mcp</code></pre><div class="row"><button class="button" hidden aria-label="Copy ChatGPT setup">Copy · 複製</button><a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">Client guide ↗</a><span role="status"></span></div></details>
+<details><summary>Codex CLI</summary><p>Run the command yourself only if the alias is unused. Use codex mcp login publish_mcp when ready to authorize.</p><pre><code>codex mcp add publish_mcp --url https://grader.recmoment.net/publish/mcp</code></pre><div class="row"><button class="button" hidden aria-label="Copy Codex CLI setup">Copy · 複製</button><a href="https://developers.openai.com/learn/docs-mcp">Client guide ↗</a><span role="status"></span></div></details>
+<details><summary>GitHub Copilot in VS Code</summary><p>Open your user MCP configuration and merge the entry under servers.</p><pre><code>{
+  &quot;servers&quot;: {
+    &quot;publish_mcp&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://grader.recmoment.net/publish/mcp&quot;
+    }
+  }
+}</code></pre><div class="row"><button class="button" hidden aria-label="Copy GitHub Copilot in VS Code setup">Copy · 複製</button><a href="https://code.visualstudio.com/docs/agent-customization/mcp-servers">Client guide ↗</a><span role="status"></span></div></details>
+<details><summary>Cursor</summary><p>Merge the entry under mcpServers in your personal ~/.cursor/mcp.json file.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;publish_mcp&quot;: {
+      &quot;url&quot;: &quot;https://grader.recmoment.net/publish/mcp&quot;
+    }
+  }
+}</code></pre><div class="row"><button class="button" hidden aria-label="Copy Cursor setup">Copy · 複製</button><a href="https://cursor.com/guides/coding-agent-mcp">Client guide ↗</a><span role="status"></span></div></details>
+<details><summary>Gemini CLI</summary><p>Merge the entry under mcpServers in your personal ~/.gemini/settings.json file.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;publish-social&quot;: {
+      &quot;httpUrl&quot;: &quot;https://grader.recmoment.net/publish/mcp&quot;
+    }
+  }
+}</code></pre><div class="row"><button class="button" hidden aria-label="Copy Gemini CLI setup">Copy · 複製</button><a href="https://geminicli.com/docs/get-started/configuration-v1/">Client guide ↗</a><span role="status"></span></div></details>
+
+</article><article><h2>2 · Check the permission</h2>
+<p>Confirm the service is <strong>grader.recmoment.net</strong>. A live preview requires a compatible OAuth callback, an eligible workspace and a connected Facebook Page or professional Instagram account. The grant permits public posting. Cancel if the destination or permissions are unexpected. AI provider fees may apply.</p>
+<a href="status.html">Check compatibility</a> · <a href="https://grader.recmoment.net/publish/connect">Manage connections</a></article>
+<article><h2>3 · Stop at preview</h2><p>Ask your assistant to check the destination first. Use fictional copy and only media you can share. Instagram requires a public HTTPS JPEG.</p>
+<blockquote>Use check_connection. Show me the platform and account and wait for me to confirm the destination. Then use preview_post only. Do not publish or schedule anything.</blockquote>
+<p>This instruction does not restrict the underlying authorization.</p><a href="review-kit.html#developer">Test public discovery without signing in</a></article>
+<details><summary>Source &amp; MIT license</summary>
+<p><a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/main/site/en/connect.html">Read this helper’s source</a>. License applies only to this HTML helper. It does not cover the hosted service or brand assets.</p>
+<p>Copyright © 2027 Publish Social contributors</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p></details></main>
+<footer><a href="preview-hk.html" lang="zh-HK">繁體中文預覽指南</a><a href="review-kit.html">Share feedback</a></footer>
+<script>
+for (const btn of document.querySelectorAll('button')) {
+  btn.hidden = false;
+  btn.addEventListener('click', async () => {
+    const block = btn.closest('details');
+    const status = block.querySelector('[role=status]');
+    try {
+      await navigator.clipboard.writeText(block.querySelector('code').textContent);
+      status.textContent = 'Copied · 已複製';
+    } catch {
+      status.textContent = 'Select the text and copy manually · 請手動複製';
+    }
+  });
+}
+</script></body></html>

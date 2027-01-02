@@ -102,3 +102,9 @@ Codex OAuth and a Facebook preview have been tested. Other clients and live publ
 - [简体中文](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/zh-Hans.html)
 - [日本語](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/ja.html)
 - [Español](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/es.html)
+
+## Publish MCP · Publish Social by Marketing Grader
+
+- [Facebook Page and Instagram preview questions](https://mingmprod-arch.github.io/publish-social-mcp/site/en/answers.html)
+- [AI setup helper and open source license](https://mingmprod-arch.github.io/publish-social-mcp/site/en/connect.html)
+- [Independent trial protocol](https://mingmprod-arch.github.io/publish-social-mcp/site/en/partners.html)

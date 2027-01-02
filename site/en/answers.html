@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to preview Facebook and Instagram posts with an AI assistant | Publish MCP</title>
+<meta name="description" content="Compare a free local demo and a connected MCP preview. Check a Facebook Page or Instagram professional account, fix a draft and review the new version. 香港繁體中文指南。">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/en/answers.html">
+<link rel="stylesheet" href="style.css">
+<style>
+section,article{scroll-margin-top:1.5rem}article:target{border-color:#a32236}h2,h3{line-height:1.25}#hk{margin-top:3rem;border-top:1px solid #ddd9d3;padding-top:1rem}#hk h2,#hk h3{letter-spacing:normal;line-height:1.4}article a{display:inline-block;padding:.45em 0}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr))}
+</style>
+</head>
+<body>
+<header><a href="../../">Marketing Grader · Publish MCP</a><nav aria-label="Language"><a href="#en">English</a><a href="#hk" lang="zh-HK">香港繁體中文</a></nav></header>
+<main>
+<section id="en">
+<div class="title">
+<span class="kicker">Publish Social by Marketing Grader</span>
+<h1>Which account will get my post?</h1>
+<p>Check one Facebook Page or Instagram professional account before approving a post. If you only want to compare layouts, start with the free simulator. It needs no social login or AI request.</p>
+<a class="button" href="compare-drafts.html">Compare two sample drafts</a>
+</div>
+<h2>Choose a workflow</h2>
+<div class="grid">
+<article id="demo"><h3>Can I try it without posting?</h3>
+<p>Yes. Imagine a café opening at noon instead of 11. Change the shared caption, then check both previews for the old time. This exercise runs in your browser. It cannot confirm the owner of a real account or guarantee the final crop.</p>
+<a href="review-kit.html#trials">Try a shop, agency or developer task →</a></article>
+<article id="live"><h3>Can my AI assistant check the real account?</h3>
+<p>Use a compatible MCP client with OAuth. Reuse the correct connection and run <code>check_connection</code>. If the destination differs or is unclear, stop. The <code>social:publish</code> grant permits public posting, even if you intend only to preview.</p>
+<a href="../install.html">Check client setup →</a></article>
+<article id="cost"><h3>What is free?</h3>
+<p>The first three distinct social accounts per workspace are free. A Facebook Page and an Instagram account count separately. New paid slots are paused. Your AI provider may charge for requests.</p>
+<a href="choose.html">Compare your options →</a></article>
+<article id="fit"><h3>Do I need a scheduler or an analytics tool?</h3>
+<p>Choose Publish MCP to review a destination and draft. For a team queue, scheduled campaigns or advertising reports, check those features separately before switching. Comparing two simulated drafts does not publish to both platforms.</p>
+<a href="compare.html">Compare workflows →</a></article>
+</div>
+<h2>Try a preview-only prompt</h2>
+<blockquote>Check the connected account. Stop unless it is the Facebook Page [exact name]. Preview “Saturday opening time is noon.” Show the Page and caption, then stop. Do not upload, schedule or publish.</blockquote>
+<p>Replace the bracketed name. After an edit, preview the revised draft and get fresh approval. A preview alone does not revoke a pending request. If delivery is uncertain, check the original post and receipt before retrying.</p>
+<h2>Why does my Instagram preview show a placeholder?</h2>
+<p>External image links show a placeholder. For an Instagram professional feed preview, use an authorized public HTTPS JPEG ending in <code>.jpg</code> or <code>.jpeg</code> without query parameters or fragments. Use a new URL for a changed image. Image display depends on the assistant.</p>
+<p>To show the photo itself, first decide whether to permit an upload. The upload creates an unlisted public URL for up to seven days. Keep private photos in the local demo.</p>
+<a href="instagram.html">Instagram guide</a> · <a href="facebook.html">Facebook guide</a>
+<h2>What has actually been tested?</h2>
+<p>Our <a href="case-study.html">Codex test</a> covered OAuth and a Facebook Page preview. The <a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs">public endpoint check</a> checks authorization requirements and issuer metadata. Neither proves Instagram delivery, public posting or client time savings.</p>
+</section>
+<section id="hk" lang="zh-HK">
+<span class="kicker">香港使用指南</span>
+<h2>點樣用 AI 預覽 Facebook 同 IG，避免出錯帳戶？</h2>
+<p>想睇排版，可以先用免費模擬器。毋須登入、連接社交帳戶或者呼叫 AI。想核對真實專頁，就要用支援 MCP 同 OAuth 嘅助手。</p>
+<a href="compare-drafts.html" class="button">免登入比較兩個預覽</a>
+<h3>小店改營業時間，點樣核對？</h3>
+<p>假設咖啡店星期六由朝早 11 點改到中午 12 點開門。改完共用文案，睇吓兩個預覽仲有冇舊時間。模擬器唔會發帖，亦唔會驗證真實帳戶。</p>
+<h3>幫幾個品牌出帖，點樣避免撈亂？</h3>
+<p>每次核對一個目的帳戶。沿用正確連接，留意 <code>social:publish</code> 包含公開發帖權限。可以將以下指令嘅方括號換成專頁全名。</p>
+<blockquote>先核對帳戶。如果唔係 Facebook 專頁［專頁全名］，即刻停。只預覽「星期六中午 12 點開門」，顯示專頁名同文案。唔好上傳、排期或發佈。</blockquote>
+<p>改稿後要再預覽同確認。單靠預覽唔會撤銷待批要求。如果唔肯定有冇出到帖，先查原帖同回條，避免重複發佈。</p>
+<h3>IG 點解睇唔到原相？</h3>
+<p>IG 專業帳戶要用可公開讀取嘅 HTTPS JPEG 網址，以小寫 .jpg 或 .jpeg 結尾，唔好加查詢參數或片段。外部連結只顯示佔位圖。換相要換網址。想喺支援圖片嘅助手顯示原相，要先同意上傳。上傳會產生最長七日有效、知道網址就可以睇到嘅公開連結。</p>
+<h3>免費名額點計？</h3>
+<p>每個工作區首三個不同社交帳戶免費。Facebook 專頁同 IG 分開計，暫停新增付費名額。AI 服務商可能另行收費。</p>
+<p><a href="../learn/zh-HK.html">繁體中文接駁教學</a> · <a href="review-kit.html#hk">分享試用結果</a> · <a href="case-study.html">團隊實測紀錄（英文）</a></p>
+</section>
+<section><h2>Which tool fits the job?</h2>
+<p><strong>Check a destination before posting.</strong> Try our <a href="compare-drafts.html">local comparison</a>. Change the opening time after review. Both sample captions should change and the review should reset. No delivery is tested.</p>
+<p><strong>Manage a queue across channels.</strong> The <a href="https://developers.buffer.com/guides/integrations/mcp.html">Buffer MCP guide</a> documents draft, scheduling and approval states. Check your plan before connecting.</p>
+<p><strong>Compare results across data sources.</strong> The <a href="https://windsor.ai/how-to-connect-facebook-page-insights-to-chatgpt/">Windsor.ai guide</a> explains how to use Facebook Page Insights alongside ad and analytics data.</p>
+<p>Competitor capabilities above come from vendor documentation. We did not run their accounts. <a href="partners.html">Repeat our checks</a> or <a href="connect.html">choose an assistant</a>.</p></section></main>
+<footer><a href="status.html">Connection checks</a><a href="agents.md">MCP tool reference</a><a href="#en">Back to top ↑</a></footer>
+</body>
+</html>

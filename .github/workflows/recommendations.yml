@@ -16,6 +16,8 @@ jobs:
       - run: node --test tests/recommendations.test.mjs
       - name: Summarize verified pairs and flag missing answers
         run: node tests/recommendations.mjs
+      - name: Compare matched answers without guessing missing reasons
+        run: node tests/diagnose-recommendations.mjs </dev/null >> "$GITHUB_STEP_SUMMARY"
       - name: Prepare the next randomized blind round
         run: node tests/blind-round.mjs
       - uses: actions/upload-artifact@v4
