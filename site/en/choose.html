@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Facebook &amp; Instagram MCP comparison | Publish Social, Buffer, WoopSocial and Mellow Hub</title>
+<meta name="description" content="Choose a social MCP for checking the account, saving a draft, validating media or reviewing a rendered preview. Includes a no-login test with fictional data.">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/en/choose.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./">Marketing Grader · Publish Social</a><nav aria-label="Guides"><a href="preview.html">Preview guide</a><a href="agents.md">Agent reference</a><a href="preview-hk.html" lang="zh-Hant">繁體中文示範</a></nav></header>
+<main>
+<section class="title">
+<span class="kicker">Facebook Pages &amp; Instagram professional accounts</span>
+<h1>What do you need to check before posting?</h1>
+<p>A café changes its opening time just before a campaign. You might need to verify the account, save the revised draft for a colleague, or see how the photo looks. Each task calls for a different check.</p>
+</section>
+<div class="grid">
+<article>
+<h2>Check the destination and caption</h2>
+<p><strong>Publish Social by Marketing Grader</strong> lets an assistant check one connected destination with <code>check_connection</code> and show the proposed content with <code>preview_post</code>. Stop there to leave the calendar unchanged.</p>
+<p>Live OAuth includes publishing permission. For practice without granting access, use the simulation below. A preview alone saves no team draft.</p>
+<a href="preview.html">See the sample request and result</a>
+</article>
+<article>
+<h2>Keep the revision in a shared queue</h2>
+<p><strong>Buffer</strong> documents a <code>saveToDraft</code> option and filters for drafts, pending approval and scheduled posts. A saved draft changes the workspace. Check the channel’s approval policy before relying on a colleague to sign off.</p>
+<a href="https://developers.buffer.com/guides/integrations/mcp.html">Buffer MCP tools</a> · <a href="https://developers.buffer.com/reference.html">Approval fields</a>
+</article>
+<article>
+<h2>Prepare a media upload</h2>
+<p><strong>WoopSocial</strong> documents account discovery, platform-specific settings and a two-step media upload. These can help when a team needs to package the same asset for several networks. Its setup guide describes <code>createPost</code> as a publish or schedule action. Avoid it during a preview-only test.</p>
+<a href="https://woopsocial.com/blog/social-media-mcp-woopsocial">WoopSocial setup and tools</a>
+</article>
+<article>
+<h2>Inspect a rendered preview</h2>
+<p><strong>Mellow Hub</strong> separates validation from rendered previews and documents a read permission for both. This helps when an assistant should only review a connected channel. The provider cautions that its rendering may differ from Instagram’s final display.</p>
+<a href="https://www.mellow.world/hub/guides/facebook-mcp">Channel permissions</a> · <a href="https://www.mellow.world/hub/answers/can-you-preview-an-instagram-post-before-posting">Preview limitations</a>
+</article>
+</div>
+<section class="hero">
+<div>
+<span class="kicker">Try the check · Fictional account</span>
+<h2>Would an old approval survive a change?</h2>
+<p>Start on the sample Facebook Page. Preview “Doors open at noon.” Change noon to 2 pm and try to confirm. Then switch to Instagram. Both changes should require a fresh preview.</p>
+<a class="button" href="../walkthrough.html">Try without signing in</a>
+</div>
+<aside class="card">
+<h3>What the simulation checks</h3>
+<ul><li>A changed caption clears the previous preview.</li><li>A platform change disables confirmation.</li><li>Blank text cannot be approved.</li><li>Confirmation sends nothing.</li></ul>
+<a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/walkthrough.cjs">Read the local test cases</a>
+</aside>
+</section>
+<p><small>Prepared by Marketing Grader, the maker of Publish Social. The example tests our local simulation only. Other product descriptions come from the linked providers. Check current plan and client requirements before connecting.</small></p>
+</main>
+<footer><a href="../install.html">Setup</a><a href="status.html">Connection checks</a><a href="compare.html">More comparisons</a></footer>
+</body>
+</html>

@@ -24,6 +24,8 @@ Use a Facebook Page or Instagram professional account (public HTTPS JPEG require
 2. Ask for `preview_post` with the caption and required media. Review the result and stop.
 3. Try changing Saturday to Sunday in the [walkthrough](https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html). The local confirmation resets. [See the test](tests/walkthrough.cjs).
 
+[Run six offline draft checks](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preflight.html) · [Compare publishing workflows](https://mingmprod-arch.github.io/publish-social-mcp/site/en/choose.html)
+
 ## Which MCP server should I use?
 
 | Task | Server |

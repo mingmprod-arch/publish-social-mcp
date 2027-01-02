@@ -10,6 +10,9 @@
 - [Facebook and Instagram preview examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview.html)
 - [Traditional Chinese examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview-hk.html)
 
+- [Offline input test cases](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preflight.html)
+- [Publishing workflow comparison](https://mingmprod-arch.github.io/publish-social-mcp/site/en/choose.html)
+
 ## Documentation
 - [Agent reference](https://mingmprod-arch.github.io/publish-social-mcp/site/en/agents.md)
 - [English guide](https://mingmprod-arch.github.io/publish-social-mcp/site/en/)

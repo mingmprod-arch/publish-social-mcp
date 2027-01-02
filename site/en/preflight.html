@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Facebook and Instagram drafts offline | Publish MCP</title>
+<meta name="description" content="Try six Facebook Page and Instagram draft checks without connecting an account. Compare expected and actual results with the public demo validator.">
+<link rel="stylesheet" href="style.css"><main><a href="./">Publish MCP</a>
+<h1>Will this draft pass the first check?</h1>
+<p>Run six examples in your browser. No sign-in, image downloads, account access or publishing. The examples use the same caption and URL checks as our <a href="../try.html">draft demo</a>.</p>
+<button class="button" id="run">Run six checks</button><ol aria-live="polite" id="results"></ol>
+<h2>What passing means</h2><p>The draft meets the demo’s input rules. A valid-looking URL can still point to a missing image. This does not test OAuth, live permissions, image availability or final rendering.</p>
+<h2>Review it independently</h2><p>In the <a href="../walkthrough.html">simulated approval flow</a>, approve a fictional draft, edit its caption and check whether approval resets. If delivery is uncertain in a real workflow, verify the destination before retrying.</p>
+<p>From the <a href="https://github.com/mingmprod-arch/publish-social-mcp">public repository</a>, run <code>node tests/preflight.cjs</code> without credentials. <a href="preflight.js">Inspect test cases</a>.</p>
+<p><a href="https://github.com/mingmprod-arch/publish-social-mcp/issues/new">Report a mismatch</a> with the example name, expected result, observed result and browser. Issues are public. Use fictional data only. Never share tokens or client details.</p>
+<a href="choose.html">Compare publishing workflows</a></main><script src="../draft-check.js"></script><script src="preflight.js"></script></html>
