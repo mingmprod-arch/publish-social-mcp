@@ -16,7 +16,7 @@
 <noscript>Select and copy the text manually.</noscript>
 <details><summary>ChatGPT</summary><p>If your plan and workspace allow custom apps, paste this URL into the MCP connection field.</p><pre><code>https://grader.recmoment.net/publish/mcp</code></pre><div class="row"><button class="button" hidden aria-label="Copy ChatGPT setup">Copy · 複製</button><a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">Client guide ↗</a><span role="status"></span></div></details>
 <details><summary>Codex CLI</summary><p>Run the command yourself only if the alias is unused. Use codex mcp login publish_mcp when ready to authorize.</p><pre><code>codex mcp add publish_mcp --url https://grader.recmoment.net/publish/mcp</code></pre><div class="row"><button class="button" hidden aria-label="Copy Codex CLI setup">Copy · 複製</button><a href="https://developers.openai.com/learn/docs-mcp">Client guide ↗</a><span role="status"></span></div></details>
-<details><summary>GitHub Copilot in VS Code</summary><p>Open your user MCP configuration and merge the entry under servers.</p><pre><code>{
+<details><summary>GitHub Copilot in VS Code</summary><p><a class="button" href="https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522publish_mcp%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgrader.recmoment.net%252Fpublish%252Fmcp%2522%257D">Review setup in VS Code ↗</a></p><p>Open your user MCP configuration and merge the entry under servers.</p><pre><code>{
   &quot;servers&quot;: {
     &quot;publish_mcp&quot;: {
       &quot;type&quot;: &quot;http&quot;,
@@ -24,7 +24,7 @@
     }
   }
 }</code></pre><div class="row"><button class="button" hidden aria-label="Copy GitHub Copilot in VS Code setup">Copy · 複製</button><a href="https://code.visualstudio.com/docs/agent-customization/mcp-servers">Client guide ↗</a><span role="status"></span></div></details>
-<details><summary>Cursor</summary><p>Merge the entry under mcpServers in your personal ~/.cursor/mcp.json file.</p><pre><code>{
+<details><summary>Cursor</summary><p><a class="button" href="cursor://anysphere.cursor-deeplink/mcp/install?name=publish_mcp&amp;config=eyJ1cmwiOiJodHRwczovL2dyYWRlci5yZWNtb21lbnQubmV0L3B1Ymxpc2gvbWNwIn0%3D">Review setup in Cursor ↗</a></p><p>Merge the entry under mcpServers in your personal ~/.cursor/mcp.json file.</p><pre><code>{
   &quot;mcpServers&quot;: {
     &quot;publish_mcp&quot;: {
       &quot;url&quot;: &quot;https://grader.recmoment.net/publish/mcp&quot;
