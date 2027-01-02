@@ -9,11 +9,21 @@ body:
         Use fictional examples. Omit names, account IDs, photos, client data, passwords and tokens. No need to publish anything.
         請勿貼出帳戶、客戶資料、相片或密鑰。毋須發帖。
   - type: dropdown
+    id: audience
+    attributes:
+      label: Which task did you try? 試咗邊個情境？
+      options:
+        - Shop opening hours / 小店營業時間
+        - Agency account check / 代理核對帳戶
+        - Developer discovery / 開發者連接測試
+        - Other / 其他
+  - type: dropdown
     id: context
     attributes:
       label: What did you try? 你試咗邊一步？
       options:
         - Browser simulator only / 只試模擬器
+        - Public metadata only / 只核對公開資料
         - Connecting an account / 嘗試接駁
         - Connected account preview / 已接駁並預覽
         - Existing live workflow / 實際日常使用

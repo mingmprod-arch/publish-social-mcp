@@ -7,6 +7,15 @@
 <main><div class="title"><span class="kicker">Independent test · No sign-in</span><h1>Would you catch a last-minute change?</h1>
 <p>Imagine a café changes its opening time just after you finish reviewing a post. Try the local demo on your phone or desktop. No account connection or real post is needed.</p>
 <a class="button" href="compare-drafts.html">Open the draft comparison</a></div>
+<section id="trials"><h2>Choose a test · 揀一個情境試吓</h2>
+<p>These are team tests. We welcome independent results, including failures. No live posts or customer data needed.</p>
+<div class="grid">
+<article id="shop"><h3>Shop owner · 小店</h3><p>Saturday opening moves from 11 to noon. Edit the shared caption. Can you spot the new time in both previews?</p><p lang="zh-HK">改咗開門時間，兩邊預覽仲有冇舊時間？</p><a href="compare-drafts.html">Compare Facebook and IG →</a></article>
+<article id="agency"><h3>Agency · 代理公司</h3><p>A client changes a draft after review. Find the destination before confirming. What do you need to check again?</p><p lang="zh-HK">客戶臨時改稿，你喺邊一步睇到出帖帳戶？</p><a href="../walkthrough.html">Try the approval walkthrough →</a></article>
+<article id="developer"><h3>Developer · 開發者</h3><p>From the public repository root with Node 20+, run <code style="overflow-wrap:anywhere">node tests/public-discovery.mjs</code>. Compare the authorization challenge and issuer. No token needed.</p><p lang="zh-HK">只核對公開連接資料，唔登入、唔出帖。</p><a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs">Inspect the check →</a></article>
+</div>
+<details><summary>Our test results · 團隊實測範圍</summary><p>Local draft comparison and walkthrough checks passed. The live endpoint required authorization and the OAuth metadata matched. These checks do not establish delivery or time saved. <a href="case-study.html">Read the separate Facebook preview test</a>.</p></details>
+<p><a href="https://github.com/mingmprod-arch/publish-social-mcp/issues/new?template=experience.yml">Tell us where you got stuck · 回報試用結果</a> · Public GitHub form. Use fictional details. Quoting is opt-in.</p></section>
 <div class="grid"><article><h2>1 · Try the same draft twice</h2><p>Use a sample photo you own. Set the Page to Lantern Café and the Instagram handle to @lantern.example. Enter this shared caption.</p><blockquote>Join us Saturday at 11 for our first coffee tasting.</blockquote></article>
 <article><h2>2 · Change one time</h2><p>Mark the draft reviewed. Change 11 to 12 in the shared caption. Does the interface tell you another review is needed? Do both previews now show 12 and the correct account?</p><a href="../walkthrough.html">Try a simulated account check</a></article></div>
 <h2>What did you notice?</h2><p>Tell us which device you used, what you expected and what happened. Critical findings are welcome. The demo runs locally and does not test OAuth or delivery.</p>
