@@ -1,0 +1,38 @@
+name: Publish Social field notes
+description: Share a real workflow or a simulator test. English and Cantonese welcome.
+title: "[Experience] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public on GitHub · 公開留言**
+        Use fictional examples. Omit names, account IDs, photos, client data, passwords and tokens. No need to publish anything.
+        請勿貼出帳戶、客戶資料、相片或密鑰。毋須發帖。
+  - type: dropdown
+    id: context
+    attributes:
+      label: What did you try? 你試咗邊一步？
+      options:
+        - Browser simulator only / 只試模擬器
+        - Connecting an account / 嘗試接駁
+        - Connected account preview / 已接駁並預覽
+        - Existing live workflow / 實際日常使用
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect and what happened? 你想做到咩？結果點？
+      description: Include any confusion or failure. Which step helped or slowed you down?
+      placeholder: "Task → Steps → Result / 目標 → 步驟 → 結果"
+    validations:
+      required: true
+  - type: dropdown
+    id: permission
+    attributes:
+      label: May Marketing Grader quote your text anonymously on its website? 可否喺網站匿名引用文字？
+      description: This issue stays public either way. No answer means no permission.
+      options:
+        - Feedback only / 只供回饋
+        - Anonymous quotation allowed / 同意匿名引用
+      default: 0
