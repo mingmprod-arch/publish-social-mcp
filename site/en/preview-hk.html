@@ -5,6 +5,18 @@
 <body><header><a href="./">Marketing Grader · Publish Social</a><nav><a href="preview.html">English</a><a href="agents.md">Agent guide</a></nav></header>
 <main><section class="hero"><div><span class="kicker">MCP · preview_post</span><h1>點樣用 MCP 預覽 Facebook 專頁同 Instagram 帖文？</h1><p>用 Publish Social 核對專頁、文案同圖片。免登入試稿，轉帳戶或改稿後重新預覽。</p><a class="button" href="../walkthrough.html">試用模擬帳戶</a></div>
 <aside class="card"><span class="kicker">模擬預覽</span><h2>Sample Studio</h2>Facebook Page<blockquote>星期六嚟工作室印張明信片。</blockquote><strong>只供核稿，未發佈</strong></aside></section>
-<h2>試下咁問助手</h2><blockquote>先用 check_connection 核對 Sample Studio 嘅 Facebook 專頁。如果吻合，用 preview_post 預覽「星期六嚟工作室印張明信片。」然後停低。唔好排期或發帖。</blockquote><p>Instagram 專業帳戶要加公開 HTTPS JPEG 圖片網址。預覽用嚟核對內容，實際裁切以平台為準。</p>
-<h2>改稿後點做？</h2><p>試吓將星期六改成星期日。互動示範會取消上次確認，要重新預覽。正式操作亦應重新核對帳戶同內容。</p><h2>如果帳戶唔啱？</h2><p>例如你想用 Facebook，但見到 Instagram @sample_studio，就停低。唔好代替用戶改綁定。</p><h2>要授權先試到嗎？</h2><p>示範用虛構資料，毋須登入。真實連接用 OAuth，social:publish 包含公開發帖權限。只想試版面，揀模擬帳戶。</p>
+<h2>想比較兩個版面？</h2>
+<p><a href="compare-drafts.html">揀一張相，並排睇 Facebook 同 IG</a>。免登入，相片留喺裝置。按「確認預覽」只會標記你睇過，唔會授權或發佈。</p>
+<h2>連接後，複製一句畀助手</h2>
+<p>將示例帳戶換成你自己嘅帳戶。每次只核對一個目的地。</p>
+<div class="grid">
+<article><h3>Facebook 專頁</h3><blockquote>先用 check_connection 核對 Sample Studio 嘅 Facebook 專頁。吻合先用 preview_post 預覽「星期六嚟工作室印張明信片。」顯示專頁同全文就停低。唔好排期或發帖。</blockquote></article>
+<article><h3>Instagram 專業帳戶</h3><blockquote>先用 check_connection 核對 Instagram @sample_studio。吻合先用 preview_post 預覽「星期六嚟工作室印張明信片。」配我提供嘅公開 JPEG 網址。顯示帳戶、全文同圖片資料就停低。缺圖先問我，唔好上傳、排期或發帖。</blockquote></article>
+</div>
+<h2>圖片點解未顯示？</h2>
+<p>IG 需要公開 HTTPS 圖片網址，以小寫 .jpg 或 .jpeg 結尾，唔加查詢參數或 #。外部網址可能只顯示連結或佔位。請核對原圖，唔好當成實際裁切效果。未獲准公開嘅相片請用本機示範。</p>
+<h2>改稿要再確認</h2>
+<blockquote>將星期六改成星期日。重新核對帳戶，預覽修訂後嘅全文同圖片，等我重新確認。唔好發佈。</blockquote>
+<p>換帳戶、改字或換圖都要重新預覽。換圖請用新網址，同一網址嘅內容可以改變。發現帳戶唔啱就停低，保留原有綁定。</p>
+<details><summary>點樣避免誤發或重複發帖？</summary><p>正式連接嘅 OAuth 權限 social:publish 包含公開發帖。只有你明確要求公開發佈並確認最終內容，助手先應該繼續。收到核稿連結時，先喺瀏覽器核對原稿。未確認就停低。如果提交後逾時，先查平台同發佈紀錄，唔好直接重試。</p></details>
 <a href="../install.html">連接助手</a></main><footer><a href="../preview-demo.mp4">18s demo</a><a href="status.html">OAuth status</a><a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/walkthrough.cjs">Demo tests</a></footer></body></html>

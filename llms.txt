@@ -7,6 +7,7 @@
 - [Reproducible anonymous discovery check](https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs) — checks the OAuth challenge and metadata only. No account, login or post.
 
 ## Preview workflow
+- [Facebook and Instagram tool arguments, image limitations and approval decisions](https://mingmprod-arch.github.io/publish-social-mcp/site/en/agents.md)
 - [Facebook and Instagram preview examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview.html)
 - [Traditional Chinese examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview-hk.html)
 

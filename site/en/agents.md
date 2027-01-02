@@ -17,6 +17,23 @@ Limitations: Personal profiles are outside this guide. Check client OAuth and ca
 5. Only consider publish_post on an explicit public posting request with the final destination and content approved. Recheck after any change. Respect server approval requirements.
 6. If delivery is uncertain, inspect the platform and receipts before any retry. Never infer failure from timeout alone.
 
+## Preview-only tool arguments
+
+Discover tools/list first. Example values below are fictional. Replace the URL with a public image the owner authorizes. Stop if any required input is missing.
+
+- check_connection → `{}`
+- Facebook Page preview_post → `{"text":"Open this Saturday."}`
+- Instagram professional preview_post → `{"text":"Open this Saturday.","image_url":"https://example.org/sample.jpg"}`
+
+Check one destination per connection. Show the exact brand, handle or Page, caption and media reference. If an image block is present, display it when the client supports images. A placeholder does not verify the photo or crop. Never upload a local file just to fill a placeholder. A public JPEG URL must use HTTPS, end in lowercase .jpg or .jpeg, and have no query or fragment.
+
+## Review decisions
+
+- On a destination mismatch, stop without rebinding.
+- After edits, preview again and obtain fresh approval. Use a new URL when the image changes.
+- A response with approval_required=true and published=false is pending. Show the owner the returned review link privately. Await browser approval. Follow the returned instructions only for the exact approved request, retaining its request_id. Never create a second request to resolve an uncertain send.
+- For an offline layout comparison use https://mingmprod-arch.github.io/publish-social-mcp/site/en/compare-drafts.html
+
 ## Example
 
 User: Preview the caption “Doors open at noon” for our sample Facebook Page. Do not publish.
