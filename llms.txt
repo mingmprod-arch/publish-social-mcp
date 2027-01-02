@@ -6,6 +6,10 @@
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mingmprod-arch%2Fpublish-social/versions/latest)
 - [Reproducible anonymous discovery check](https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs) — checks the OAuth challenge and metadata only. No account, login or post.
 
+## Preview workflow
+- [Facebook and Instagram preview examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview.html)
+- [Traditional Chinese examples](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview-hk.html)
+
 ## Documentation
 - [Agent reference](https://mingmprod-arch.github.io/publish-social-mcp/site/en/agents.md)
 - [English guide](https://mingmprod-arch.github.io/publish-social-mcp/site/en/)

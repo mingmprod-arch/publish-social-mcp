@@ -16,6 +16,14 @@ Use a Facebook Page or Instagram professional account (public HTTPS JPEG require
 
 [Install in your assistant](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html) · [Facebook and Instagram examples](https://mingmprod-arch.github.io/publish-social-mcp/site/facebook-instagram-guide.html) · [Sitemap](https://mingmprod-arch.github.io/publish-social-mcp/sitemap.xml)
 
+## How to preview a Facebook Page or Instagram post with MCP
+
+[Preview guide](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview.html) · [繁體中文](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preview-hk.html)
+
+1. Run `check_connection` and match the account to your intended destination.
+2. Ask for `preview_post` with the caption and required media. Review the result and stop.
+3. Try changing Saturday to Sunday in the [walkthrough](https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html). The local confirmation resets. [See the test](tests/walkthrough.cjs).
+
 ## Which MCP server should I use?
 
 | Task | Server |
