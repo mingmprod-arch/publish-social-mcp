@@ -2,9 +2,9 @@
  "$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
  "name":"io.github.mingmprod-arch/publish-social",
  "title":"Publish Social by Marketing Grader",
- "description":"Preview and publish posts to a Facebook Page or Instagram professional account via OAuth.",
- "websiteUrl":"https://mingmprod-arch.github.io/publish-social-mcp/site/",
- "version":"0.1.2",
+ "description":"Check a Facebook Page or Instagram professional account, preview a post, then publish with approval.",
+ "websiteUrl":"https://mingmprod-arch.github.io/publish-social-mcp/site/en/",
+ "version":"0.1.3",
  "repository":{"url":"https://github.com/mingmprod-arch/publish-social-mcp","source":"github"},
  "remotes":[{"type":"streamable-http","url":"https://grader.recmoment.net/publish/mcp"}]
 }

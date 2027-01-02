@@ -1,5 +1,11 @@
 # Publish Social by Marketing Grader
 
+**Facebook Page & Instagram MCP for preview-first publishing**
+
+[English guide](site/en/) · [Watch the 18-second simulation](https://mingmprod-arch.github.io/publish-social-mcp/site/preview-demo.mp4) · [Agent reference](site/en/agents.md) · [Compare tools](site/en/compare.html) · [Connection checks](https://mingmprod-arch.github.io/publish-social-mcp/site/en/status.html)
+
+Try this in a connected assistant: “Confirm the destination, preview ‘Doors open at noon’ and stop. Do not schedule or publish.”
+
 Connect one Facebook Page or Instagram professional account to an AI assistant. Review the destination and caption before you approve a public post.
 
 [Try the no-login walkthrough](https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html) · [Review a draft with a colleague](https://mingmprod-arch.github.io/publish-social-mcp/site/review.html) · [Connect an AI client](https://mingmprod-arch.github.io/publish-social-mcp/site/install.html)

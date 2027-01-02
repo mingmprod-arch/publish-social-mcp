@@ -7,6 +7,9 @@
 - [Reproducible anonymous discovery check](https://github.com/mingmprod-arch/publish-social-mcp/blob/main/tests/public-discovery.mjs) — checks the OAuth challenge and metadata only. No account, login or post.
 
 ## Documentation
+- [Agent reference](https://mingmprod-arch.github.io/publish-social-mcp/site/en/agents.md)
+- [English guide](https://mingmprod-arch.github.io/publish-social-mcp/site/en/)
+- [Connection checks](https://mingmprod-arch.github.io/publish-social-mcp/site/en/status.html)
 - [No-login interactive walkthrough](https://mingmprod-arch.github.io/publish-social-mcp/site/walkthrough.html) — simulated account check, preview, revision and review. Never publishes.
 - [Facebook and Instagram printable draft review](https://mingmprod-arch.github.io/publish-social-mcp/site/review.html) — local checklist only, no server-side team approval.
 - [Local preview without OAuth](https://mingmprod-arch.github.io/publish-social-mcp/site/try.html)
