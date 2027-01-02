@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex OAuth and a Facebook Page preview | Publish MCP test case</title>
+<meta name="description" content="What Marketing Grader tested with Codex and a Facebook Page, how to check a destination, and where to stop before a post goes public.">
+<link rel="canonical" href="https://mingmprod-arch.github.io/publish-social-mcp/site/en/case-study.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="../../">Marketing Grader · Publish MCP</a><nav><a href="../install.html#codex">Codex setup</a><a href="../learn/zh-HK.html" lang="zh-HK">繁體中文教學</a></nav></header>
+<main>
+<div class="title">
+<span class="kicker">First-party test · Facebook Pages</span>
+<h1>Can I preview a Facebook post in Codex?</h1>
+<p>Yes. Marketing Grader tested Codex OAuth and a Facebook preview. The test record covers those two steps. It does not establish successful delivery to a public feed.</p>
+</div>
+<div class="grid">
+<article><h2>What we verified</h2><p>Codex authorization through OAuth and a preview for Facebook. The <a href="https://github.com/mingmprod-arch/publish-social-mcp/blob/c101a1827d6543f06a1277e4b2c6b31bb1b1d14b/README.md#L84">project test note</a> records the scope. No customer account details are needed to read it.</p></article>
+<article><h2>What remains unverified</h2><p>This case does not cover Instagram, other AI clients, scheduled delivery or actual publication. It provides no evidence of audience reach or time saved.</p></article>
+</div>
+<h2>Try the account check first</h2>
+<p>If you only want to explore the steps, use the simulator. It uses fictional data and needs no authorization.</p>
+<a class="button" href="../walkthrough.html">Try the simulation</a>
+<p>For a connected test, use a Facebook Page you manage. The live OAuth permission allows public posting even for someone planning only a preview. Check the scope before connecting. Keep passwords and keys out of chat.</p>
+<h2>Example prompt for a connected Page</h2>
+<p>Replace the bracketed name. This example illustrates the workflow and is not a transcript of the original test.</p>
+<blockquote>Run check_connection. Stop unless the platform is Facebook and the Page is [exact Page name]. Use preview_post to show “Saturday opening hours are changing.” Show me the destination and the caption. Stop there. Do not publish or schedule anything.</blockquote>
+<p>If the destination differs or cannot be confirmed, stop. If you edit the caption, preview the new version before deciding whether to authorize publication.</p>
+</main>
+<footer><a href="facebook.html">Facebook Page guide</a><a href="status.html">Connection help</a><a href="agents.md">Tool reference</a></footer>
+</body>
+</html>

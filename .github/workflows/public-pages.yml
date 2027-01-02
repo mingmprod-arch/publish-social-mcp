@@ -15,3 +15,4 @@ jobs:
           persist-credentials: false
       - run: python3 tests/site-index.py
       - run: python3 tests/site-index.py --live
+      - run: python3 tests/discovery-paths.py

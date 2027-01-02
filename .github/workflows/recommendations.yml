@@ -16,3 +16,11 @@ jobs:
       - run: node --test tests/recommendations.test.mjs
       - name: Summarize verified pairs and flag missing answers
         run: node tests/recommendations.mjs
+      - name: Prepare the next randomized blind round
+        run: node tests/blind-round.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blind-round
+          path: blind-round.json
+          retention-days: 14
+          if-no-files-found: error

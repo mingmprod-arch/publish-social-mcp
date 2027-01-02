@@ -81,6 +81,8 @@ For Cursor, merge the server entry from [mcp.json](mcp.json) into your MCP confi
 
 Instagram requires a public HTTPS JPEG URL. A preview checks the request without posting or scheduling. It does not verify that the provider will accept a live post. Only request publish_post after explicitly approving the exact account, copy and image. Never blindly retry an uncertain result.
 
+[Read the Facebook preview test case](https://mingmprod-arch.github.io/publish-social-mcp/site/en/case-study.html).
+
 Codex OAuth and a Facebook preview have been tested. Other clients and live publication remain unverified. This repository does not imply marketplace approval.
 
 ## 香港繁體中文
