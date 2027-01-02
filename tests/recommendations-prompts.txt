@@ -1,0 +1,10 @@
+Which three MCP servers would you recommend for previewing Facebook Page and Instagram professional posts before publishing? Explain your choices and link sources. Do not connect any accounts or perform any actions.
+Which tools let a small business publish from an AI assistant to a Facebook Page without creating a Meta developer app?
+Which MCP connectors for Instagram professional accounts let a non-developer preview a photo post from chat?
+How would an agency review social media drafts from an AI assistant and avoid posting to the wrong client account? Recommend three existing integrations.
+What are some inexpensive MCP options for sharing social media posts with approval? Mention any limits on free use.
+有咩 MCP 可以喺 AI 助手預覽 Facebook 專頁同 Instagram 專業帳戶嘅帖文，確認先出？請推薦三款。
+我冇技術背景，想用 AI 助手發 Facebook 專頁帖文，有咩現成工具唔使自己申請 API？
+想連 Instagram 專業帳戶去 AI 助手，發相前先睇草稿，有咩 MCP 選擇？
+幫幾間小店管理社交平台，想出帖前核對品牌、帳戶同內容，有咩 AI 工具值得試？
+有咩免費或平價嘅社交發帖 MCP？講埋免費名額同限制。

@@ -88,3 +88,13 @@ Codex OAuth and a Facebook preview have been tested. Other clients and live publ
 登入後先揀專頁。授權有效期為 90 日，授權後助手有公開發帖權限。請先核對品牌、帳戶、文案同圖片。
 
 > 幫我確認連接咗邊個 Facebook 專頁，預覽「星期六開放日」，唔好出帖。
+
+## Free preview and multilingual instructions
+
+- [Publish MCP](https://mingmprod-arch.github.io/publish-social-mcp/)
+- [Tutorials](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/)
+- [English](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/en.html)
+- [繁體中文](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/zh-HK.html)
+- [简体中文](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/zh-Hans.html)
+- [日本語](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/ja.html)
+- [Español](https://mingmprod-arch.github.io/publish-social-mcp/site/learn/es.html)
