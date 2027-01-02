@@ -30,3 +30,8 @@
 
 ## Access
 Streamable HTTP endpoint https://grader.recmoment.net/publish/mcp requires social:publish approval. check_connection identifies the destination. preview_post does not publish or schedule. publish_post can publish publicly. A preview does not establish delivery. Read-only calendar access uses a different endpoint.
+
+
+## Inline photos and reapproval
+
+Facebook Page and Instagram feed previews return a JPEG layout and exact text via preview_post. The assistant must support image responses. An external URL shows a placeholder. To show the actual photo, ask permission before upload_image. Upload creates an unlisted public URL for up to seven days and may expire earlier if access changes. Supply that URL to preview_post under the same grant. Never upload just to test. For a new photo use a fresh URL. Editing an external file at the same URL cannot be detected. Resubmitting edited content for immediate approval with the same request ID replaces the prior approval. Preview alone does not revoke or approve a request.
