@@ -17,6 +17,9 @@
 - [Offline input test cases](https://mingmprod-arch.github.io/publish-social-mcp/site/en/preflight.html)
 - [Publishing workflow comparison](https://mingmprod-arch.github.io/publish-social-mcp/site/en/choose.html)
 
+## Workflow comparison
+- [Publish MCP and Buffer](https://mingmprod-arch.github.io/publish-social-mcp/site/en/buffer.html) — a first-party comparison with source links and a reproducible exercise.
+
 ## Documentation
 - [Local Facebook and Instagram side-by-side photo demo](https://mingmprod-arch.github.io/publish-social-mcp/site/en/compare-drafts.html)
 

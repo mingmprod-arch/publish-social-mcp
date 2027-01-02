@@ -10,6 +10,7 @@ Limitations: Personal profiles are outside this guide. Check client OAuth and ca
 
 ## Safe sequence
 
+0. Check for an existing Publish Social connection before proposing setup. Preserve it and avoid duplicate authorization. An account check alone never authorizes uploads or publication.
 1. Without authorization, offer the local simulator at https://mingmprod-arch.github.io/publish-social-mcp/site/try.html with fictional data.
 2. For a live preview, follow the client's OAuth flow. Never ask for secrets in chat. Discover the current tool schema through tools/list.
 3. Run check_connection. Compare brand, platform and account against the user's request. If different or unclear, stop and ask for the correct destination. Preserve existing connections.
