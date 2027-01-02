@@ -14,3 +14,7 @@ The fixed historical baseline comes from two anonymous observation rounds. ChatG
 ## Weekly blind packet
 
 The Friday job also generates blind-round.json for the next cutoff. Each client receives all ten fixed prompt IDs once in shuffled order. Send only the individual prompt in a clean session. Exclude personal instructions, tools and repository context. Record first answers only. The packet contains no prompts naming either tracked product. Never count generated tasks as responses. Use the stable IDs above when recording reviewed ranks. No responses or credentials belong in artifacts.
+
+### Round ending 2027-01-08 · collection context
+
+ChatGPT Q1 used guest access. Gemini Q1–10 each used a fresh signed-in Temporary Chat in Auto mode, with five English and five Cantonese prompts. These sessions were not anonymous. No connected social actions were requested. Only paired ranks are stored. This partial round does not estimate all five platforms.
